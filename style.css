@@ -1,0 +1,58 @@
+.container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 350px;
+    margin: auto;
+    margin-top: 100px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+.card-intro{
+    color: rgb(93, 92, 92);
+    margin-top: 10px;
+    padding: 10px;
+}
+.card-name{
+    margin-top: 30px;
+}
+image{
+    width: 100px;
+    border-radius: 50%;
+}
+button{
+    display: block;
+    margin: 30px auto;
+    padding: 10px;
+    width: 200px;
+    color: white;
+    background: linear-gradient(45deg, #5bd66b, #4fd1ff, #b26bff);
+    cursor: pointer;
+    background-size: 300% 300%;
+    border: none;
+    border-radius: 12px;
+    animation: aurora 5s ease infinite;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px rgba(255,255,255,0.8);
+    text-transform: uppercase;
+}
+button:hover{
+    background: linear-gradient(45deg, #a55bd6, #ff4f4f, #6b81ff);
+    background-size: 300% 300%;
+}   
+@keyframes aurora{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
